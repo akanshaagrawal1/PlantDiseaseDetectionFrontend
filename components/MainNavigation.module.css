@@ -1,0 +1,151 @@
+/* MainNavigation.module.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif:wght@300&display=swap');
+/* Apply the font to an element */
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 2px;
+    border-radius: 0.75rem;
+    color: white;
+    background-color: #1C8137;
+    transition: all 0.3s ease-in-out;
+
+    background-color:  #1C8137;
+    padding: 1%;
+    margin: 0;
+    
+  font-family: 'Young+Serif', sans-serif;
+  }
+  
+  .menuIcon {
+    display: none; /* Hide menu icon by default */
+    flex-direction: column;
+    cursor: pointer;
+    padding: 5px;
+  }
+  
+  .bar {
+    background-color: white;
+    height: 2px;
+    width: 30px;
+    margin: 4px 0; /* Increased margin for spacing */
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .navList {
+
+    list-style: none;
+    padding: 0;
+    display: flex;
+  }
+  
+  .navItem {
+    margin-right: 20px;
+    color: white;
+    padding: 10px; /* Added padding */
+    font-size: 18px;
+    border-radius: 2rem;
+
+  }
+    .navItem:hover {
+        background-color: #00CE37;
+        border-radius: 2rem;
+  }
+  
+  .navItem:last-child {
+    margin-right: 0;
+  }
+  
+  .navItem a {
+    
+    color: white;
+    text-decoration: none;
+  }
+  .navItem a:visited {
+    
+    color: 1F7637;
+    text-decoration: none;
+  }
+  
+  .left {
+    display: flex;
+    align-items: center;
+  }
+  
+  .right {
+    display: flex;
+    align-items: center;
+  }
+  
+  /* Show menu when menu icon is clicked */
+  .show {
+    display: flex !important;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+  }
+  
+  /* Style the menu icon when the menu is open */
+  .open .bar:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+  
+  .open .bar:nth-child(2) {
+    opacity: 0;
+  }
+  
+  .open .bar:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+  /* Style for the logo container */
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 1%;
+}
+
+.logo {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+}
+
+.logoText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+}
+
+.logoName {
+  font-size: 30px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 1px;
+  font-family: 'Young Serif', serif;
+}
+
+.logoName span {
+  color: #9FE1CB;
+}
+
+.logoTagline {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.72);
+  letter-spacing: 3px;
+  margin-top: 4px;
+  font-family: sans-serif;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .logoName {
+    font-size: 22px;
+  }
+  .logoTagline {
+    display: none;
+  }
+}
